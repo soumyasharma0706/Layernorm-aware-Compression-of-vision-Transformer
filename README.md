@@ -1,5 +1,5 @@
-# DeepCompress-ViT (CVPR 2025)
-Code for DeepCompress-ViT: Rethinking Model Compression to Enhance Efficiency of Vision Transformers at the Edge
+# Layernorm aware compression of vision transformer 
+Code for DeepCompress-ViT for compressing it more without having any more change in accuracy.
  
 ## Requirements
 - Python 3.8.19  
